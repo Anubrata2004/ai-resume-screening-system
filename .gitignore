@@ -1,0 +1,12 @@
+﻿resume_model_final/
+resume_model_v5/
+data/
+outputs/
+Resume/
+__pycache__/
+*.csv
+*.pkl
+*.zip
+*.safetensors
+*.pdf
+*.pyc
